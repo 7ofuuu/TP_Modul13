@@ -32,7 +32,8 @@ Aplikasi manajemen tugas (To-Do List) dengan fitur autentikasi menggunakan Larav
 ### 1. Clone atau Download Repository
 
 ```bash
-cd C:\Kuliah\Semester 5\WebPro\TP_Modul13
+git clone https://github.com/7ofuuu/TP_Modul13.git
+cd TP_Modul13.git
 ```
 
 ### 2. Install Dependencies
